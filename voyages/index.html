@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulaire de réservation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Réservation du Vol</h1>
+        <form id="reservationForm">
+            <label for="destination">Destination:</label>
+            <select id="destination" required>
+                <option value="Antananarivo">ANTANANARIVO</option>
+                <option value="Fianarantsoa">FIANARANTSOA</option>
+                <option value="Tamatave">TAMATAVE</option>
+                <option value="Mahajanga">MAHAJANGA</option>
+                <option value="Sainte-Marie">DIEGO</option>
+                <option value="Toliara">TOLIARA</option>
+            </select>
+            <label for="nom">Nom:</label>
+            <input type="text" id="nom" required>
+            <label for="cin">N° CIN:</label>
+            <input type="text" id="cin" required>
+            <label for="tel">N° télephone</label>
+            <input type="number" id="tel" required>
+            <label for="date">Date de départ:</label>
+            <input type="date" id="date" required>
+            <label for="vol">N° de vol:</label>
+            <input type="text" id="vol" required>
+            <div>
+            <button class="XX">Réserver</button>
+            </div>
+        </form>
+        <form action="destination.html">
+            <button class="XX">Déstinations</button>
+        </form>
+        <a href="backend.html" class="link">Voir ou Modifier les réservations</a>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Back-end Réservations</title>
+    <link rel="stylesheet" href="backend.css">
+</head>
+<body>
+    <div class="Backend">
+        <h1>Liste des réservations</h1>
+        <table id="reservationsTable" border="1" cellpadding="5">
+            <thead>
+                <tr>
+                    <th>Destination</th>
+                    <th>Nom</th>
+                    <th>CIN</th>
+                    <th>Télephone</th>
+                    <th>Date</th>
+                    <th>Vol</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table><BR></BR>
+        <form action="index.html">
+            <button class="q">Rétoure au Formulaire</button>
+        </form>
+    </div>
+
+    <script>
+        function loadReservations(){
+            const reservations = JSON.parse(localStorage.getItem('reservations')) || [];
+            const tbody = document.querySelector('#reservationsTable tbody');
+            tbody.innerHTML = '';
+
+            reservations.forEach((res, index) => {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td>${res.destination}</td>
+                    <td>${res.nom}</td>
+                    <td>${res.cin}</td>
+                    <td>${res.tel}</td>
+                    <td>${res.date}</td>
+                    <td>${res.vol}</td>
+                    <td>
+                        <button class="z" onclick="editReservation(${index})">Modifier</button>
+                        <button class="x" onclick="deleteReservation(${index})">Supprimer</button>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        function deleteReservation(index){
+            let reservations = JSON.parse(localStorage.getItem('reservations')) || [];
+            reservations.splice(index, 1);
+            localStorage.setItem('reservations', JSON.stringify(reservations));
+            loadReservations();
+        }
+
+        function editReservation(index){
+            let reservations = JSON.parse(localStorage.getItem('reservations')) || [];
+            const res = reservations[index];
+            const newNom = prompt("Modifier le nom:", res.nom);
+            if(newNom) res.nom = newNom;
+            const newTélephone = prompt("Modifier le télephone:", res.tel);
+            if(newTélephone) res.tel = newTélephone;
+            const newVol = prompt("Modifier le n° de vol:", res.vol);
+            if(newVol) res.vol = newVol;
+            localStorage.setItem('reservations', JSON.stringify(reservations));
+            loadReservations();
+        }
+
+        window.onload = loadReservations;
+    </script>
+</body>
+</html>

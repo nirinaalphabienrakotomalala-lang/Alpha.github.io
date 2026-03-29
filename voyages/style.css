@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    background:url("/home/nirina/Bureau/projet vitaa/Tophy/rano.JPG") no-repeat center center/cover;
+    justify-content: center;
+    padding-top: 250px;
+ 
+}
+.container {
+    padding: 10px 90px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    width: 400px;
+    height: auto;
+    margin-top: -90px;
+    margin-left: 400px;
+    background-color: rgba(0 , 0 , 0 , 0.5);
+    color: aliceblue;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 7px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.XX {
+    margin-top: 25px;
+    width: 104%;
+    padding: 10px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.XX:hover {
+    background-color: #2980b9;
+}
+
+.link {
+    display: block;
+    margin-top: 15px;
+    text-align: center;
+    text-decoration: none;
+    color: antiquewhite;
+}
+.x{
+    margin-top: -700px;
+   text-align: center;
+}
+.s{
+    margin-top: -25px;
+    width: 10%;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 490px;
+}
+.o{
+    margin-top: -25px;
+    width: 10%;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: -10px;
+    margin-top: -10px;
+}
+.p{
+   
+    width: 10%;
+    height: auto;
+    padding: auto;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: -610px;
+    margin-bottom: 100px;
+}
+.réservation{
+ width: 500px;
+ height: 30px;
+ left:-10%;
+}
